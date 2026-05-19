@@ -1,0 +1,14 @@
+Z:\c#\bankingApplication\banking application 11\banking application 11\banking application 11\bin\Debug\net8.0\banking application 11.exe
+Z:\c#\bankingApplication\banking application 11\banking application 11\banking application 11\bin\Debug\net8.0\banking application 11.deps.json
+Z:\c#\bankingApplication\banking application 11\banking application 11\banking application 11\bin\Debug\net8.0\banking application 11.runtimeconfig.json
+Z:\c#\bankingApplication\banking application 11\banking application 11\banking application 11\bin\Debug\net8.0\banking application 11.dll
+Z:\c#\bankingApplication\banking application 11\banking application 11\banking application 11\bin\Debug\net8.0\banking application 11.pdb
+Z:\c#\bankingApplication\banking application 11\banking application 11\banking application 11\obj\Debug\net8.0\banking application 11.GeneratedMSBuildEditorConfig.editorconfig
+Z:\c#\bankingApplication\banking application 11\banking application 11\banking application 11\obj\Debug\net8.0\banking application 11.AssemblyInfoInputs.cache
+Z:\c#\bankingApplication\banking application 11\banking application 11\banking application 11\obj\Debug\net8.0\banking application 11.AssemblyInfo.cs
+Z:\c#\bankingApplication\banking application 11\banking application 11\banking application 11\obj\Debug\net8.0\banking application 11.csproj.CoreCompileInputs.cache
+Z:\c#\bankingApplication\banking application 11\banking application 11\banking application 11\obj\Debug\net8.0\banking application 11.dll
+Z:\c#\bankingApplication\banking application 11\banking application 11\banking application 11\obj\Debug\net8.0\refint\banking application 11.dll
+Z:\c#\bankingApplication\banking application 11\banking application 11\banking application 11\obj\Debug\net8.0\banking application 11.pdb
+Z:\c#\bankingApplication\banking application 11\banking application 11\banking application 11\obj\Debug\net8.0\banking application 11.genruntimeconfig.cache
+Z:\c#\bankingApplication\banking application 11\banking application 11\banking application 11\obj\Debug\net8.0\ref\banking application 11.dll

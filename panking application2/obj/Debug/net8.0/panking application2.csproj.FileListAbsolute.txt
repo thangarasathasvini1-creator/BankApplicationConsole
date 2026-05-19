@@ -1,0 +1,14 @@
+Z:\c#\bankingApplication\panking application2\obj\Debug\net8.0\panking application2.GeneratedMSBuildEditorConfig.editorconfig
+Z:\c#\bankingApplication\panking application2\obj\Debug\net8.0\panking application2.AssemblyInfoInputs.cache
+Z:\c#\bankingApplication\panking application2\obj\Debug\net8.0\panking application2.AssemblyInfo.cs
+Z:\c#\bankingApplication\panking application2\obj\Debug\net8.0\panking application2.csproj.CoreCompileInputs.cache
+Z:\c#\bankingApplication\panking application2\bin\Debug\net8.0\panking application2.exe
+Z:\c#\bankingApplication\panking application2\bin\Debug\net8.0\panking application2.deps.json
+Z:\c#\bankingApplication\panking application2\bin\Debug\net8.0\panking application2.runtimeconfig.json
+Z:\c#\bankingApplication\panking application2\bin\Debug\net8.0\panking application2.dll
+Z:\c#\bankingApplication\panking application2\bin\Debug\net8.0\panking application2.pdb
+Z:\c#\bankingApplication\panking application2\obj\Debug\net8.0\panking application2.dll
+Z:\c#\bankingApplication\panking application2\obj\Debug\net8.0\refint\panking application2.dll
+Z:\c#\bankingApplication\panking application2\obj\Debug\net8.0\panking application2.pdb
+Z:\c#\bankingApplication\panking application2\obj\Debug\net8.0\panking application2.genruntimeconfig.cache
+Z:\c#\bankingApplication\panking application2\obj\Debug\net8.0\ref\panking application2.dll

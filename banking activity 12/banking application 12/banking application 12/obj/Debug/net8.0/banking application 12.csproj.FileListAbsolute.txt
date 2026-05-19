@@ -1,0 +1,4 @@
+Z:\c#\bankingApplication\banking activity 12\banking application 12\banking application 12\obj\Debug\net8.0\banking application 12.GeneratedMSBuildEditorConfig.editorconfig
+Z:\c#\bankingApplication\banking activity 12\banking application 12\banking application 12\obj\Debug\net8.0\banking application 12.AssemblyInfoInputs.cache
+Z:\c#\bankingApplication\banking activity 12\banking application 12\banking application 12\obj\Debug\net8.0\banking application 12.AssemblyInfo.cs
+Z:\c#\bankingApplication\banking activity 12\banking application 12\banking application 12\obj\Debug\net8.0\banking application 12.csproj.CoreCompileInputs.cache
